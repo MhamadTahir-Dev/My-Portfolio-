@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="background" x1="1200" y1="0" x2="0" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142d55"/>
+      <stop offset=".52" stop-color="#0a1730"/>
+      <stop offset="1" stop-color="#080f21"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="220" y1="142" x2="827" y2="362" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b4770"/>
+      <stop offset=".55" stop-color="#183d69"/>
+      <stop offset="1" stop-color="#252d61"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="956" y1="170" x2="1034" y2="248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff3b0"/>
+      <stop offset="1" stop-color="#ffb454"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#69d9ff"/>
+      <stop offset="1" stop-color="#8493ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#020817" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" rx="26" fill="url(#background)"/>
+  <circle cx="1090" cy="112" r="220" fill="#2878c6" fill-opacity=".08"/>
+  <circle cx="688" cy="764" r="270" fill="#5365dc" fill-opacity=".06"/>
+  <path d="M190 0v750" stroke="#a9c5ff" stroke-opacity=".1"/>
+
+  <g font-family="Inter, Manrope, Arial, sans-serif">
+    <g>
+      <path d="M30 33c0-7.18 5.82-13 13-13h16c7.18 0 13 5.82 13 13v16c0 7.18-5.82 13-13 13H43c-7.18 0-13-5.82-13-13V33Z" fill="#52c6f5" fill-opacity=".16" stroke="#83dcff" stroke-opacity=".42"/>
+      <path d="M42 45c3-9 13-14 21-10-1 8-7 14-16 14-2 0-4-1-5-4Z" fill="url(#accent)"/>
+      <text x="81" y="46" fill="#f2f7ff" font-size="21" font-weight="700" letter-spacing="-.5">skycast</text>
+      <text x="32" y="112" fill="#7590b6" font-size="10" font-weight="700" letter-spacing="1.8">WORKSPACE</text>
+      <rect x="17" y="128" width="156" height="41" rx="11" fill="#4a9eff" fill-opacity=".16"/>
+      <rect x="17" y="128" width="3" height="41" rx="1.5" fill="#6acfff"/>
+      <path d="M36 143h14m-7-7v14" stroke="#82ddff" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="61" y="154" fill="#edf6ff" font-size="12" font-weight="600">Overview</text>
+      <circle cx="43" cy="195" r="7" stroke="#728aa9" stroke-width="1.5"/>
+      <path d="M43 184v3m0 16v3m-11-11h3m16 0h3m-19-8 2 2m12 12 2 2m0-16-2 2m-12 12-2 2" stroke="#728aa9" stroke-width="1.3" stroke-linecap="round"/>
+      <text x="61" y="199" fill="#90a5c4" font-size="12">Forecast</text>
+      <path d="M36 228h14v14H36zM39 224v4m8-4v4" stroke="#728aa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="61" y="239" fill="#90a5c4" font-size="12">Calendar</text>
+      <path d="M37 275c4-5 10-5 14 0m-12 5h10" stroke="#728aa9" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="44" cy="268" r="2" fill="#728aa9"/>
+      <text x="61" y="279" fill="#90a5c4" font-size="12">Locations</text>
+      <path d="M29 646h148" stroke="#a9c5ff" stroke-opacity=".12"/>
+      <circle cx="43" cy="678" r="14" fill="#345677"/>
+      <text x="43" y="682" text-anchor="middle" fill="#d9f3ff" font-size="10" font-weight="700">AM</text>
+      <text x="65" y="676" fill="#e6effc" font-size="11" font-weight="600">Alex Morgan</text>
+      <text x="65" y="692" fill="#7f96b7" font-size="9">Personal account</text>
+    </g>
+
+    <g>
+      <text x="222" y="41" fill="#f4f7ff" font-size="15" font-weight="650">Weather overview</text>
+      <text x="222" y="59" fill="#8399b9" font-size="9.5">Your local forecast at a glance</text>
+      <rect x="937" y="21" width="178" height="38" rx="10" fill="#ffffff" fill-opacity=".045" stroke="#afc7e9" stroke-opacity=".13"/>
+      <circle cx="954" cy="40" r="5" stroke="#89a2c3" stroke-width="1.4"/>
+      <path d="m958 44 4 4" stroke="#89a2c3" stroke-width="1.4" stroke-linecap="round"/>
+      <text x="972" y="44" fill="#8da2c0" font-size="10">Search city...</text>
+      <circle cx="1150" cy="40" r="19" fill="#ffffff" fill-opacity=".05" stroke="#afc7e9" stroke-opacity=".14"/>
+      <path d="M1150 29v4m0 14v4m-11-11h4m14 0h4m-18-8 3 3m8 8 3 3m0-14-3 3m-8 8-3 3" stroke="#a9bedc" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M210 78h970" stroke="#afc7e9" stroke-opacity=".11"/>
+    </g>
+
+    <text x="222" y="111" fill="#f3f7ff" font-size="20" font-weight="650" letter-spacing="-.4">Good morning, Alex</text>
+    <text x="222" y="130" fill="#8399b9" font-size="10">Tuesday, June 18, 2024 <tspan fill="#536c8c">  /  </tspan> San Francisco, CA</text>
+    <rect x="1045" y="91" width="115" height="30" rx="8" fill="#ffffff" fill-opacity=".05" stroke="#a9c5ff" stroke-opacity=".14"/>
+    <path d="M1062 101v11m-4-7h8m-6-4 2-2 2 2m-7 7 2 2 2-2" stroke="#91acd0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1076" y="110" fill="#bccce2" font-size="9.5" font-weight="550">°F <tspan fill="#637b9b"> / </tspan> °C</text>
+
+    <g filter="url(#shadow)">
+      <rect x="210" y="145" width="618" height="220" rx="18" fill="url(#hero)" stroke="#b6dcff" stroke-opacity=".2"/>
+      <circle cx="756" cy="174" r="104" fill="#63c9ff" fill-opacity=".06"/>
+      <text x="235" y="178" fill="#d4eaff" font-size="11" font-weight="550">CURRENT WEATHER</text>
+      <circle cx="242" cy="202" r="3" fill="#6ce2b7"/>
+      <text x="253" y="206" fill="#a9c8e8" font-size="10">San Francisco</text>
+      <text x="232" y="282" fill="#ffffff" font-size="76" font-weight="500" letter-spacing="-5">72<tspan dx="4" dy="-31" font-size="30" font-weight="400">°</tspan></text>
+      <text x="237" y="311" fill="#e2efff" font-size="15" font-weight="550">Mostly sunny</text>
+      <text x="237" y="333" fill="#a9c4e3" font-size="10">Feels like 74°  <tspan fill="#7196bc">·</tspan>  H: 76°  L: 61°</text>
+      <g transform="translate(720 195)">
+        <circle cx="38" cy="38" r="24" fill="url(#sun)"/>
+        <g stroke="#ffd978" stroke-width="3" stroke-linecap="round">
+          <path d="M58 38h12M6 38h12M38 6v12M38 58v12M52 24l9-9M15 61l9-9M52 52l9 9M15 15l9 9"/>
+        </g>
+        <path d="M20 88c2-9 9-15 18-15 7 0 13 4 16 10 2-2 5-3 8-3 8 0 14 6 14 14H20Z" fill="#bdddf7" fill-opacity=".9"/>
+        <path d="M27 89h47" stroke="#f4fbff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <path d="M235 344h568" stroke="#d4eaff" stroke-opacity=".12"/>
+      <text x="237" y="358" fill="#a8c4e1" font-size="9">UV INDEX</text>
+      <text x="295" y="358" fill="#f0f7ff" font-size="9" font-weight="600">Moderate</text>
+      <text x="396" y="358" fill="#a8c4e1" font-size="9">WIND</text>
+      <text x="435" y="358" fill="#f0f7ff" font-size="9" font-weight="600">8 mph</text>
+      <text x="517" y="358" fill="#a8c4e1" font-size="9">HUMIDITY</text>
+      <text x="580" y="358" fill="#f0f7ff" font-size="9" font-weight="600">54%</text>
+      <text x="656" y="358" fill="#a8c4e1" font-size="9">VISIBILITY</text>
+      <text x="727" y="358" fill="#f0f7ff" font-size="9" font-weight="600">10 mi</text>
+    </g>
+
+    <g>
+      <rect x="845" y="145" width="335" height="220" rx="18" fill="#ffffff" fill-opacity=".045" stroke="#a9c5ff" stroke-opacity=".15"/>
+      <text x="870" y="176" fill="#eef5ff" font-size="12" font-weight="600">Sunrise &amp; sunset</text>
+      <text x="870" y="194" fill="#8299b8" font-size="9">DAYLIGHT</text>
+      <text x="1153" y="194" text-anchor="end" fill="#a9c9e8" font-size="9">14h 32m</text>
+      <path d="M885 274c29-80 218-80 247 0" stroke="#435c7d" stroke-width="2"/>
+      <path d="M885 274c15-37 47-61 83-70" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="972" cy="204" r="6" fill="#7ad9ff" stroke="#d6f5ff" stroke-width="2"/>
+      <circle cx="885" cy="274" r="3" fill="#7086a4"/>
+      <circle cx="1132" cy="274" r="3" fill="#7086a4"/>
+      <circle cx="1009" cy="255" r="15" fill="#ffc76c" fill-opacity=".13"/>
+      <circle cx="1009" cy="255" r="7" fill="#ffd47d"/>
+      <path d="M1009 243v-5m0 34v-5m-12-12h-5m39 0h-5m-25-8 4 4m17 17 4 4m0-25-4 4m-17 17-4 4" stroke="#ffd47d" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="870" y="299" fill="#9bb0cb" font-size="9">5:42 AM</text>
+      <text x="1155" y="299" text-anchor="end" fill="#9bb0cb" font-size="9">8:14 PM</text>
+      <path d="M870 316h285" stroke="#a9c5ff" stroke-opacity=".12"/>
+      <path d="M874 333h12" stroke="#68d5ff" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="893" y="337" fill="#adc0da" font-size="9">Daylight remaining</text>
+      <text x="1154" y="337" text-anchor="end" fill="#e6f1ff" font-size="9" font-weight="600">6h 18m</text>
+    </g>
+
+    <g>
+      <rect x="210" y="385" width="970" height="150" rx="17" fill="#ffffff" fill-opacity=".04" stroke="#a9c5ff" stroke-opacity=".14"/>
+      <text x="234" y="415" fill="#f0f5ff" font-size="12" font-weight="600">Today's forecast</text>
+      <text x="1154" y="415" text-anchor="end" fill="#81b9ed" font-size="9">Next 24 hours  →</text>
+      <path d="M234 429h922" stroke="#a9c5ff" stroke-opacity=".1"/>
+      <g text-anchor="middle">
+        <text x="282" y="450" fill="#849bb9" font-size="9">NOW</text>
+        <circle cx="282" cy="473" r="7" fill="#ffd36f"/>
+        <path d="M282 461v-3m0 30v-3m-12-12h-3m33 0h-3m-24-9 2 2m16 16 2 2m0-20-2 2m-16 16-2 2" stroke="#ffd36f" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="282" y="512" fill="#ecf4ff" font-size="11" font-weight="600">72°</text>
+        <text x="455" y="450" fill="#849bb9" font-size="9">11 AM</text>
+        <circle cx="455" cy="473" r="7" fill="#ffd36f"/>
+        <path d="M455 461v-3m0 30v-3m-12-12h-3m33 0h-3m-24-9 2 2m16 16 2 2m0-20-2 2m-16 16-2 2" stroke="#ffd36f" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="455" y="512" fill="#ecf4ff" font-size="11" font-weight="600">74°</text>
+        <text x="628" y="450" fill="#849bb9" font-size="9">12 PM</text>
+        <circle cx="628" cy="473" r="7" fill="#ffd36f"/>
+        <path d="M628 461v-3m0 30v-3m-12-12h-3m33 0h-3m-24-9 2 2m16 16 2 2m0-20-2 2m-16 16-2 2" stroke="#ffd36f" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="628" y="512" fill="#ecf4ff" font-size="11" font-weight="600">76°</text>
+        <text x="801" y="450" fill="#849bb9" font-size="9">1 PM</text>
+        <circle cx="797" cy="473" r="7" fill="#ffd36f"/>
+        <path d="M797 461v-3m0 30v-3m-12-12h-3m33 0h-3m-24-9 2 2m16 16 2 2m0-20-2 2m-16 16-2 2" stroke="#ffd36f" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="801" y="512" fill="#ecf4ff" font-size="11" font-weight="600">75°</text>
+        <text x="974" y="450" fill="#849bb9" font-size="9">2 PM</text>
+        <path d="M963 475c1-7 6-11 13-11 6 0 10 3 12 8 1-1 3-2 5-2 5 0 9 4 9 9h-39Z" fill="#b9d1e8"/>
+        <circle cx="989" cy="465" r="5" fill="#ffd36f"/>
+        <text x="974" y="512" fill="#ecf4ff" font-size="11" font-weight="600">73°</text>
+        <text x="1147" y="450" fill="#849bb9" font-size="9">3 PM</text>
+        <path d="M1133 475c1-7 6-11 13-11 6 0 10 3 12 8 1-1 3-2 5-2 5 0 9 4 9 9h-39Z" fill="#b9d1e8"/>
+        <circle cx="1159" cy="465" r="5" fill="#ffd36f"/>
+        <text x="1147" y="512" fill="#ecf4ff" font-size="11" font-weight="600">71°</text>
+      </g>
+      <path d="M369 444v75M542 444v75M715 444v75M888 444v75M1061 444v75" stroke="#a9c5ff" stroke-opacity=".08"/>
+    </g>
+
+    <g>
+      <rect x="210" y="555" width="590" height="170" rx="17" fill="#ffffff" fill-opacity=".04" stroke="#a9c5ff" stroke-opacity=".14"/>
+      <text x="234" y="585" fill="#f0f5ff" font-size="12" font-weight="600">5-day forecast</text>
+      <text x="774" y="585" text-anchor="end" fill="#8299b8" font-size="9">San Francisco</text>
+      <path d="M234 598h542" stroke="#a9c5ff" stroke-opacity=".1"/>
+      <g font-size="9.5">
+        <text x="236" y="621" fill="#b1c2d9">Today</text>
+        <circle cx="365" cy="616" r="5" fill="#ffd36f"/>
+        <text x="389" y="621" fill="#8299b8">Sunny</text>
+        <text x="737" y="621" text-anchor="end" fill="#edf4ff" font-weight="600">76°</text>
+        <text x="773" y="621" text-anchor="end" fill="#7187a5">61°</text>
+        <path d="M234 632h542" stroke="#a9c5ff" stroke-opacity=".07"/>
+        <text x="236" y="651" fill="#b1c2d9">Wed</text>
+        <path d="M358 648c1-6 5-9 10-9 5 0 9 3 10 7 1-1 2-1 4-1 4 0 7 3 7 7h-31Z" fill="#b7cde4"/>
+        <circle cx="381" cy="642" r="4" fill="#ffd36f"/>
+        <text x="389" y="651" fill="#8299b8">Partly cloudy</text>
+        <text x="737" y="651" text-anchor="end" fill="#edf4ff" font-weight="600">73°</text>
+        <text x="773" y="651" text-anchor="end" fill="#7187a5">60°</text>
+        <path d="M234 662h542" stroke="#a9c5ff" stroke-opacity=".07"/>
+        <text x="236" y="681" fill="#b1c2d9">Thu</text>
+        <path d="M360 678c1-6 5-9 10-9 5 0 9 3 10 7 1-1 2-1 4-1 4 0 7 3 7 7h-31Z" fill="#b7cde4"/>
+        <text x="389" y="681" fill="#8299b8">Cloudy</text>
+        <text x="737" y="681" text-anchor="end" fill="#edf4ff" font-weight="600">69°</text>
+        <text x="773" y="681" text-anchor="end" fill="#7187a5">58°</text>
+        <path d="M234 692h542" stroke="#a9c5ff" stroke-opacity=".07"/>
+        <text x="236" y="711" fill="#b1c2d9">Fri</text>
+        <circle cx="365" cy="706" r="5" fill="#ffd36f"/>
+        <text x="389" y="711" fill="#8299b8">Sunny</text>
+        <text x="737" y="711" text-anchor="end" fill="#edf4ff" font-weight="600">74°</text>
+        <text x="773" y="711" text-anchor="end" fill="#7187a5">59°</text>
+      </g>
+    </g>
+
+    <g>
+      <rect x="817" y="555" width="173" height="80" rx="14" fill="#ffffff" fill-opacity=".045" stroke="#a9c5ff" stroke-opacity=".14"/>
+      <circle cx="842" cy="581" r="12" fill="#ffc96b" fill-opacity=".13"/>
+      <path d="m842 573 2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-5 2.6 1-5.5-4-3.9 5.5-.8 2.5-5Z" fill="#ffc96b"/>
+      <text x="862" y="583" fill="#90a5c1" font-size="9">UV INDEX</text>
+      <text x="837" y="617" fill="#f3f7ff" font-size="19" font-weight="650">4 <tspan fill="#89a1bf" font-size="9" font-weight="450">Moderate</tspan></text>
+      <rect x="1001" y="555" width="179" height="80" rx="14" fill="#ffffff" fill-opacity=".045" stroke="#a9c5ff" stroke-opacity=".14"/>
+      <circle cx="1026" cy="581" r="12" fill="#66d8ff" fill-opacity=".13"/>
+      <path d="M1018 579h13m-4-4 4 4-4 4m-9 5h10" stroke="#73d9ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1046" y="583" fill="#90a5c1" font-size="9">WIND SPEED</text>
+      <text x="1021" y="617" fill="#f3f7ff" font-size="19" font-weight="650">8 <tspan fill="#9aacc4" font-size="9" font-weight="450">mph  ↗</tspan></text>
+      <rect x="817" y="645" width="173" height="80" rx="14" fill="#ffffff" fill-opacity=".045" stroke="#a9c5ff" stroke-opacity=".14"/>
+      <circle cx="842" cy="671" r="12" fill="#6de0d0" fill-opacity=".13"/>
+      <path d="M842 662c-3 5-6 8-6 11a6 6 0 0 0 12 0c0-3-3-6-6-11Z" stroke="#71e1cf" stroke-width="1.5"/>
+      <text x="862" y="673" fill="#90a5c1" font-size="9">HUMIDITY</text>
+      <text x="837" y="707" fill="#f3f7ff" font-size="19" font-weight="650">54<tspan fill="#f3f7ff" font-size="12">%</tspan> <tspan fill="#86a4c4" font-size="9" font-weight="450">Comfortable</tspan></text>
+      <rect x="1001" y="645" width="179" height="80" rx="14" fill="#ffffff" fill-opacity=".045" stroke="#a9c5ff" stroke-opacity=".14"/>
+      <circle cx="1026" cy="671" r="12" fill="#8aa7ff" fill-opacity=".13"/>
+      <circle cx="1026" cy="671" r="6" stroke="#99b8ff" stroke-width="1.5"/>
+      <circle cx="1026" cy="671" r="2" fill="#99b8ff"/>
+      <path d="M1016 671h3m14 0h3m-10-10v3m0 14v3" stroke="#99b8ff" stroke-width="1.3" stroke-linecap="round"/>
+      <text x="1046" y="673" fill="#90a5c1" font-size="9">VISIBILITY</text>
+      <text x="1021" y="707" fill="#f3f7ff" font-size="19" font-weight="650">10 <tspan fill="#9aacc4" font-size="9" font-weight="450">miles</tspan></text>
+    </g>
+  </g>
+</svg>
